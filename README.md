@@ -41,7 +41,6 @@
 | **[Accessible React Micro-Interactions](https://github.com/badeanstudio/react-accessible-micro-interactions)** | `MagneticButton` + `DownloadButton` (`tokens.css` + live Vite demo) | **Free / Open Starter** |
 | **[Micro-Interactions Pro Kit](https://badean.gumroad.com/l/micro-interactions-kit?utm_source=github&utm_medium=profile_readme&utm_campaign=micro_kit)** | 40+ WCAG 2.2 AA React 19 & Next.js 15 components | **Commercial Suite** |
 | **[Agent UI Kit](https://badean.gumroad.com/l/agent-ui-kit?utm_source=github&utm_medium=profile_readme&utm_campaign=agent_kit)** | 24 AI Agent components + 3 multi-agent templates (OWASP LLM) | **Commercial Suite** |
-| **[PulseAI Launchpad](https://badean.gumroad.com/l/pulseai-launchpad?utm_source=github&utm_medium=profile_readme&utm_campaign=pulseai)** | Full-stack Next.js 15 AI SaaS template (Guest Sandbox + 2FA + SSE) | **Full-Stack Template** |
 
 ---
 
