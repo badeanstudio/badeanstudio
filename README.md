@@ -10,8 +10,11 @@
 </p>
 
 <p align="center">
+  <a href="https://www.badean.studio/">
+    <img src="https://img.shields.io/badge/Website-badean.studio-E6BE8A?style=for-the-badge" alt="Badean Digital Studio Website" />
+  </a>
   <a href="https://github.com/badeanstudio/react-accessible-micro-interactions">
-    <img src="https://img.shields.io/badge/Free_Starter_Repo-GitHub-E6BE8A?style=for-the-badge&logo=github&logoColor=12100E" alt="Free Starter Repo on GitHub" />
+    <img src="https://img.shields.io/badge/Free_Starter_Repo-GitHub-12100E?style=for-the-badge&logo=github&logoColor=E6BE8A" alt="Free Starter Repo on GitHub" />
   </a>
   <a href="https://badean.gumroad.com/l/interaction-kit?utm_source=github&utm_medium=profile_readme&utm_campaign=starter_free">
     <img src="https://img.shields.io/badge/Free_Starter_ZIP-Gumroad-12100E?style=for-the-badge&logo=gumroad&logoColor=E6BE8A" alt="Free Starter ZIP on Gumroad" />
