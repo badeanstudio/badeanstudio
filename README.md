@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner-github.jpg" alt="Badean Digital Studio — Accessible UI & AI Agent Engineering" width="100%" />
+  <img src="./banner-github.jpeg" alt="Badean Digital Studio — Accessible UI & AI Agent Engineering" width="100%" />
 </p>
 
 <h1 align="center">Badean Digital Studio</h1>
